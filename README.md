@@ -9,7 +9,7 @@ Implementación usando displays de 7 segmentos.
 [![Ver video](https://img.youtube.com/vi/hwWrXF4N0As/hqdefault.jpg)](https://www.youtube.com/watch?v=hwWrXF4N0As)
 
 ## Contenido
-
+- [Código Verilog](#código-verilog)
 - [Simulación](#simulación)
 - [Sumador completo de 1 bit](#sumador-completo-de-1-bit)
   - [Testbench 1 bit](#testbench-1-bit)
@@ -20,6 +20,14 @@ Implementación usando displays de 7 segmentos.
 - [Sumador-restador de 4 bits](#sumador-restador-de-4-bits)
   - [Testbench SumadorRestador](#testbench-sumadorrestador)
   - [GTKWave SumadorRestador](#gtkwave-sumadorrestador)
+
+## Código Verilog
+El circuito se divide en 6 módulos:
+- Sumador: Sumador completo de 1 bit.
+- Sumador_4b: Utiliza 4 módulos Sumador para sumar 4 bits.
+- sumador-restador: A partir de un input Sel, utiliza el Sumador_4b y compuertas xor para sumar o restar.
+- segin: Codifica los numeros de entrada para que sean visibles en el 7 segmentos.
+- segout: Codifica los números de salida para que aparezca la suma o resta de las entradas.
 
 ## Simulación
 
