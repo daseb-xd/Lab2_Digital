@@ -2,6 +2,7 @@
 
 Laboratorio #2 de la asignatura **Electrónica Digital I** (2026-2).
 Diseño y simulación en Verilog de un **sumador completo de 1 bit**, un **sumador de 4 bits** y un **sumador-restador de 4 bits**, usando Icarus Verilog y GTKWave.
+Implementación usando displays de 7 segmentos.
 
 ## Video
 
