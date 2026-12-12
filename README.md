@@ -28,6 +28,7 @@ El circuito se divide en 6 módulos:
 - sumador-restador: A partir de un input Sel, utiliza el Sumador_4b y compuertas xor para sumar o restar.
 - segin: Codifica los numeros de entrada para que sean visibles en el 7 segmentos.
 - segout: Codifica los números de salida para que aparezca la suma o resta de las entradas.
+- Sum7seg: Unifica todos los módulos anteriores para que la FPGA reciba 2 números de 4 bits y Sel, opere y muestre los números en los 7 segmentos.
 
 ## Simulación
 
